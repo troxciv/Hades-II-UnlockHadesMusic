@@ -8,15 +8,15 @@ local order = {
 }
 
 local newData = {
-  -- {
-  --   Id = "WorldUpgradeMusicPlayerModsNikkelMUnlockHadesMusic",
-  --   DisplayName = "Recovery of Orpheus' Scriptures",
-  --   Description = "Allow the {$Keywords.MusicPlayer} to perform musical pieces originally created by Orpheus and enjoyed in the House of Hades."
-  -- },
-  -- {
-  --   Id = "WorldUpgradeMusicPlayerModsNikkelMUnlockHadesMusic_Flavor",
-  --   Description = "Though Orpheus cannot be here with us, his music may. This way, you can feel closer to your lost family and home."
-  -- },
+  {
+     Id = "WorldUpgradeMusicPlayerModsNikkelMUnlockHadesMusic",
+     DisplayName = "Rescate de las Partituras de Orfeo",
+     Description = "Permite al {$Keywords.MusicPlayer} tocar piezas musicales creadas originalmente por Orfeo y disfrutadas en la Morada de Hades."
+  },
+  {
+     Id = "WorldUpgradeMusicPlayerModsNikkelMUnlockHadesMusic_Flavor",
+     Description = "Aunque Orfeo no pueda estar aquí con nosotros, su música podrá. Así podrás sentirte más cerca de tu familia y tu hogar perdidos.."
+  },
 }
 
 local helpTextFile = rom.path.combine(rom.paths.Content, 'Game/Text/es/HelpText.es.sjson')
